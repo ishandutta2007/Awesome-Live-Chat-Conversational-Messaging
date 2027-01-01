@@ -66,6 +66,7 @@ When evaluating conversational messaging and live chat software, teams typically
 | **[tawk.to](https://www.tawk.to/)** | 🌐 ~$17M - $23M annual revenue (Bootstrapped) | $0/month (100% Free; optional $19/mo branding removal or $1/hr human chat agents) | **Free Forever**: 100% free with unlimited agents, unlimited chats, visitor tracking, and ticketing | Completely free live chat application designed to monitor and chat with website visitors seamlessly. |
 | **[Olark](https://www.olark.com/)** | 👥 ~$7M annual revenue (Bootstrapped) | $29/agent/month (billed monthly) or $23/agent/month (billed annually) | **Free Forever**: 1 agent seat, 20 chats per month limit (or 14-day full feature trial) | Simple, intuitive live chat tool for customer support, lead capture, real-time typing insights, and visitor analytics. |
 | **[Crisp](https://crisp.chat/)** | 🎯 ~$3M - $5M annual revenue (Bootstrapped) | $45/workspace/month (includes up to 4 agent seats) for Mini | **Free Forever**: Up to 2 agent seats, basic live chat widget, contact form, and shared inbox | All-in-one multichannel messaging platform for customer support, co-browsing, live chat, and CRM. |
+| **[QuatroChat](https://quatrochat.com)** | Independent | €19/month net for 1,000 AI replies; live chat is free | **Free live chat and team inbox**; 100 free AI replies | Live chat and shared team inbox for websites and online shops, with AI replies from site content and Google Shopping feed product search. EU hosting, GDPR and DPA. |
 
 ---
 
